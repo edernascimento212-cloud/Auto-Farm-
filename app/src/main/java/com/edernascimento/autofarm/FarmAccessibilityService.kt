@@ -27,8 +27,6 @@ class FarmAccessibilityService : AccessibilityService() {
     override fun onServiceConnected() { super.onServiceConnected(); windowManager = getSystemService(WINDOW_SERVICE) as WindowManager }
     override fun onAccessibilityEvent(event: AccessibilityEvent?) { /* Próxima etapa: leitura/identificação da interface do jogo. */ }
     override fun onInterrupt() { stopFarm() }
-    override fun onStartCommandCompat(action: String?) { }
-
     override fun onUnbind(intent: Intent?): Boolean { stopFarm(); removePanel(); return super.onUnbind(intent) }
 
     override fun onDestroy() { stopFarm(); removePanel(); super.onDestroy() }
