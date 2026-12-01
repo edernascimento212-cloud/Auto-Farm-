@@ -1,3 +1,5 @@
 <resources>
-    <string name="accessibility_service_description">Controla toques configurados pelo usuário no L2 Horyu.</string>
+    <string name="app_name">L2 Farm Assistant</string>
+    <string name="accessibility_service_name">L2 Farm Assistant — controles configurados</string>
+    <string name="accessibility_service_description">Executa gestos na tela somente após ativação e configuração pelo usuário.</string>
 </resources>
